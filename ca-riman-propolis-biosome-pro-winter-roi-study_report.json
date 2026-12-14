@@ -854,5 +854,9 @@
       ],
       "conclusion": "L'évaluation du Propolis Biosome-Pro de RIMAN Skincare sur le marché canadien révèle un produit doté d'une ingénierie sensorielle supérieure mais d'une confiance des consommateurs compromise. Bien que la texture encapsulée et les capacités d'hydratation répondent aux exigences rigoureuses des hivers canadiens, comme en témoigne un score Top-2-Box de 84,5 % pour la texture, l'incapacité à aborder adéquatement les préoccupations relatives aux allergies a entraîné un NPS de -13,5. Les données indiquent que la « Longévité de l'hydratation » est le seul levier efficace pour stimuler les conversions du Kit de Démarrage vers le Rituel Complet. Les recommandations stratégiques incluent une refonte immédiate de l'emballage pour mettre en avant la conformité de Santé Canada et la transparence des allergènes, couplée à des campagnes agressives d'approbation dermatologique. Sans traiter l'obstacle de l'« Incertitude sur les allergies », qui affecte 100 % des acheteurs potentiels d'upgrade, le produit risque la stagnation malgré ses mérites techniques. Les itérations futures doivent équilibrer l'innovation scientifique avec une communication claire et accessible sur la sécurité pour libérer le plein potentiel de revenus de la démographie canadienne."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
